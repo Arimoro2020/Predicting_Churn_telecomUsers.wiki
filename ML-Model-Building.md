@@ -3,4 +3,9 @@ The original data is highly stratified with respect to the target ('Churn'); 'No
 Three (3) classification Algorithms selected for the model building are: KNNClassification, RandomForestClassification, and XGBoostClassification.
 
 
-![output](https://user-images.githubusercontent.com/73043768/193432064-7a95f79e-9751-4eda-b83d-0a1d3ea78510.png)
+
+
+
+![ModelAccuracyPlot](https://user-images.githubusercontent.com/73043768/193432083-5e9e1678-84f0-4561-bc3f-b9d0803a9b8d.jpg)
+
+

@@ -6,4 +6,4 @@ Three (3) classification Algorithms selected for the model building are: KNNClas
 
 
 
-![ModelAccuracyPlot](https://user-images.githubusercontent.com/73043768/193432273-edf8bc63-387c-405b-b9f6-1fb73ddb48bc.jpg)
+![image](https://user-images.githubusercontent.com/73043768/193611790-891f6f64-65c0-44aa-8489-4d2b72066885.png)

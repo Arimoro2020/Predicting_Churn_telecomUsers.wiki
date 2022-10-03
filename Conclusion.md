@@ -1,0 +1,1 @@
+The XGBoost model has added c.5% to the baseline (ZeroR) and is thus a useful one for the 'churn' problem.

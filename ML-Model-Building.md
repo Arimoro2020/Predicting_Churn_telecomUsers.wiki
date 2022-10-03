@@ -6,11 +6,11 @@ Three (3) classification Algorithms selected for the model building are: KNNClas
 
 
 
-Model | Training | Testing
+Model Accuracy | Training | Testing
 -- | -- | --
-XGBoost | 80.72 | 78.66
-RandomForest | 82.98 | 78.37
-KNN | 81.06 | 76.81
+XGBoost | 80.72% | 78.66%
+RandomForest | 82.98% | 78.37%
+KNN | 81.06% | 76.81%
 
 
 
